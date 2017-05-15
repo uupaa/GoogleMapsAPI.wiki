@@ -12,3 +12,7 @@
 ## Point API
 
 - [Point](Point)
+
+## MapTypeId
+
+- [MapTypeId](MapTypeId)

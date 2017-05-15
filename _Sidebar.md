@@ -8,3 +8,7 @@
 - [LatLngLiteral](LatLng#latlngliteral)
 - [LatLngBounds](LatLng#latlngbounds)
 - [LatLngBoundsLiteral](LatLng#latlngboundsliteral)
+
+## Point API
+
+- [Point](Point)
